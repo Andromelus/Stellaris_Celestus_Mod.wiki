@@ -15,10 +15,15 @@ Dans Stellaris, il existe plusieurs "types" de vaisseaux. Cette page les liste t
   * Vaisseau Amiral Zetra
 * Science
 * Colonizer
+  * Vaisseau de colonisation
 * Constructor
   * Module de construction
 * Mining station
   * Module minier
+  * Colonie minière
+  * Raffinerie Mobile
+  * Extracteur tellurique
+  * Extracteur Jovien
 * Research station
   * Technocité
 * Wormhole station
@@ -30,5 +35,8 @@ Dans Stellaris, il existe plusieurs "types" de vaisseaux. Cette page les liste t
 * Military station small
   * Module de défense
 * Military Station medium
+  * Station de drones
+  * Plasma mobile
 * Military station large
+  * Station de réparation
 
